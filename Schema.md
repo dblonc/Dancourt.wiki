@@ -1,0 +1,23 @@
+servers
+column name	data type	details
+id	integer	not null, primary key
+servername	string	not null, unique
+owner_id	integer	not null, indexed, unique
+created_at	datetime	not null
+updated_at	datetime	not null
+		
+		
+
+		
+•	owner_id references users
+•	index on owner_id
+channels
+column name	data type	details
+id	integer	not null, primary key
+channelname	string	not null, unique
+hostserver_id	integer	not null, indexed, unique
+created_at	datetime	not null
+updated_at	datetime	not null
+
+•	hostserver_id references users
+•	index on hostserverd_id
