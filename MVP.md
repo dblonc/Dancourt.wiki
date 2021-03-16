@@ -1,11 +1,11 @@
 MVP List
-1.	Hosting on Heroku
-2.	New Account Creation, Login, and Guest/Demo Login
+1. Hosting on Heroku
+2. New Account Creation, Login, and Guest/Demo Login
 * Users have the ability to sign up, sign in, and sign out
-* Users will receive errors if sign up or login fails due to invalid credentials
-* Users will not have access to features without logging in (cannot join Dancourt servers/channels)
-* Users can use a demo login to experience Dancourt
-* Users will have access to all features upon successful login (Dancourt servers/ Dancourt channels)
+*  Users will receive errors if sign up or login fails due to invalid credentials
+*  Users will not have access to features without logging in (cannot join Dancourt servers/channels)
+*  Users can use a demo login to experience Dancourt
+*  Users will have access to all features upon successful login (Dancourt servers/ Dancourt channels)
 3.	Dashboard
 * Logged in users will have access to their index of joined Dancourt servers
 4.	Servers/Channels
