@@ -1,3 +1,4 @@
+```
 {
 entities: {
         users:{
@@ -41,3 +42,4 @@ entities: {
         channel_selected: true/false,
     }
 }
+```
