@@ -17,7 +17,7 @@
 * `CREATE /api/servers` - Allows user to create a server
 * `UPDATE /api/servers/:id` - Allows user to update server description
 
-## channel
+## `channel`
 * `GET /api/servers/serverid/:id` - Returns the selected channel inside the server
 * `CREATE /api/servers/serverid` - Allows user to create a channel
 * `UPDATE /api/servers/serverid/:id` - Allows user to update channel description
