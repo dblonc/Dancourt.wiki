@@ -12,10 +12,15 @@
 * `POST /api/servers/:id` - Allows user to create a server
 
 ## `server`
-* `GET /api/server/:id` - Returns the server with the matched id
+* `GET /api/servers` - Returns server list
+* `GET /api/servers/:id` - Returns the server with the matched id
+* `CREATE /api/servers` - Allows user to create a server
+* `UPDATE /api/servers/:id` - Allows user to update server description
 
 ## channel
-* `GET /api/server/serverid/:id` - Returns the selected channel inside the server
+* `GET /api/servers/serverid/:id` - Returns the selected channel inside the server
+* `CREATE /api/servers/serverid` - Allows user to create a channel
+* `UPDATE /api/servers/serverid/:id` - Allows user to update channel description
 
 
 
