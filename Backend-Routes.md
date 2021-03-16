@@ -5,6 +5,7 @@
 ## `session`
 * `POST /api/session` - Login Session
 * `DELETE /api/session` - Logout Session
+* `POST /api/signup` - Signup USer
 
 ## `dashboard`
 * `GET /api/servers` - Returns server list
