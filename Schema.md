@@ -1,4 +1,4 @@
-##users
+## users
 |      column name       |      data type     |      details                       |
 |------------------------|--------------------|------------------------------------|
 |     id                 |     integer        |     not null, primary   key        |
@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-##servers
+## servers
 |      column name     |      data type     |      details                       |
 |----------------------|--------------------|------------------------------------|
 |     id               |     integer        |     not null, primary   key        |
@@ -26,7 +26,7 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
-##channels
+## channels
 
 |      column name     |      data type     |      details                       |
 |----------------------|--------------------|------------------------------------|
@@ -39,4 +39,11 @@
 
 * `hostserver_id` references users
 * index on `hostserverd_id`
+
+## membership
+|      column name     |      data type     |      details                       |
+|----------------------|--------------------|------------------------------------|
+|     id               |     integer        |     not null, primary   key        |
+|     user_id          |     integer        |     not null, unique               |
+|     server_id        |     integer        |     not null, unique               |
 
