@@ -33,6 +33,7 @@
 |     id               |     integer        |     not null, primary   key        |
 |     description      |     string         |     not null, unique               |
 |     channelname      |     string         |     not null, unique               |
+|     messages         |     body           |     not null                       |
 |     hostserver_id    |     integer        |     not null, indexed,   unique    |
 |     created_at       |     datetime       |     not null                       |
 |     updated_at       |     datetime       |     not null                       |
