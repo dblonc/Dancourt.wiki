@@ -5,7 +5,7 @@
 * signup
 * * SessionForm
 * /dashboard
-* * friendlist
-* * serverlist
-* /server/:id
-* * /server/serverid/:id
+* /channellist
+* /serverlist
+* /servers/:id
+* * /servers/serverid/:id
