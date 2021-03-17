@@ -5,25 +5,25 @@
 ## `session`
 * `POST /api/session` - Login Session
 * `DELETE /api/session` - Logout Session
-* `POST /api/signup` - Signup USer
-
-## `dashboard`
-* `GET /api/servers` - Returns server list
-* `POST /api/servers/:id` - Allows user to create a server
 
 ## `server`
 * `GET /api/servers` - Returns server list
-* `GET /api/servers/:id` - Returns the server with the matched id
+* `GET /api/servers/:id` - Returns the server with the matched id with channels and messages in that channel
 * `CREATE /api/servers` - Allows user to create a server
 * `UPDATE /api/servers/:id` - Allows user to update server description
-* `DESTROY /api/servers/serverid/:id` - Allows the server owner to delete the server
+* `DELETE /api/servers/:id` - Allows the server owner to delete the server
 
 
 ## `channel`
-* `GET /api/servers/serverid/:id` - Returns the selected channel inside the server
-* `CREATE /api/servers/serverid` - Allows user to create a channel
-* `UPDATE /api/servers/serverid/:id` - Allows user to update channel description
-* `DESTROY /api/servers/serverid/:id` - Allows the server owner to delete a channel
+* `CREATE /api/channel/:id` - Allows user to create a channel
+* `UPDATE /api/channel/:id` - Allows user to update channel description
+* `DELETE /api/channel/:id` - Allows the server owner to delete a channel
 
+## `users`
+* `POST /api/users` - Signup User
+
+## `messages`
+* `UPDATE /api/channel/:id` - Allows a user to edit their own message
+* `DELETE /api/channel/:id` - Allows a user to delete their own message
 
 
