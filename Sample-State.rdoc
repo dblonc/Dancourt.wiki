@@ -88,9 +88,13 @@ entities: {
     },
 
     ui:{
-        loading: true/false,
         server_selected: true/false,
         channel_selected: true/false,
-    }
+    },
+
+   errors: {
+      login: ["Incorrect username/password combination"]
+   },
+   session: {currentUserId: 32}
 }
 ```
