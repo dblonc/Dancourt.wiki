@@ -19,6 +19,7 @@ entities: {
             14:{
                 id: 14,
                 servername: blue_barracudas,
+                description: The best LOTHT team!
                 owner_id: 12,
             },
 
@@ -32,6 +33,26 @@ entities: {
                 id: 30,
                 servername: KixTrade,
                 owner_id: 32,
+            },
+        }
+        channels:{
+            6:{
+                id: 6,
+                channelname: general,
+                description: general chat!
+                hostserver_id: 14,
+            },
+
+            19:{
+                id: 19,
+                channelname: team_signups,
+                hostserver_id: 14,
+            },
+
+            41:{
+                id: 41,
+                channelname: trivianight,
+                hostserver_id: 14,
             },
         }
     },
