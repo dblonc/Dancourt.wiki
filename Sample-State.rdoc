@@ -54,7 +54,24 @@ entities: {
                 channelname: trivianight,
                 hostserver_id: 14,
             },
-        }
+        },
+        messages:{
+           29:{ 
+                 id: 29,
+                 userId: 12,
+                 channelId: 6,
+                 message: 'Unless?',
+                 isPrivate: false,
+               },
+     51:{ 
+                 id: 51,
+                 user_id: 32,
+                 channel_id: 21,
+                 message: 'They cant see this',
+                 isPrivate: true,
+               },
+    
+}
     },
 
     ui:{
