@@ -63,7 +63,7 @@ entities: {
                  message: 'Unless?',
                  isPrivate: false,
                },
-     51:{ 
+           51:{ 
                  id: 51,
                  user_id: 32,
                  channel_id: 21,
@@ -71,7 +71,20 @@ entities: {
                  isPrivate: true,
                },
     
-}
+         },
+       membership:{
+           41:{ 
+                 id: 41,
+                 serverId: 14,
+                 userId: 12,
+               },
+           05:{ 
+                 id: 05,
+                 serverId: 21,
+                 userId: 12,
+               },
+      },
+
     },
 
     ui:{
