@@ -20,6 +20,7 @@
 |     servername       |     string         |     not null, unique               |
 |     description      |     string         |     not null, unique               |
 |     owner_id         |     integer        |     not null, indexed,   unique    |
+|     private_server?  |     boolean        |     not null                       |
 |     created_at       |     datetime       |     not null                       |
 |     updated_at       |     datetime       |     not null                       |
 	
@@ -30,21 +31,40 @@
 
 |      column name     |      data type     |      details                       |
 |----------------------|--------------------|------------------------------------|
-|     id               |     integer        |     not null, primary   key        |
+|     id               |     integer        |     not null, primary key          |
 |     description      |     string         |     not null, unique               |
 |     channelname      |     string         |     not null, unique               |
-|     messages         |     body           |     not null                       |
 |     hostserver_id    |     integer        |     not null, indexed,   unique    |
 |     created_at       |     datetime       |     not null                       |
 |     updated_at       |     datetime       |     not null                       |
 
-* `hostserver_id` references users
-* index on `hostserverd_id`
+
+* `hostserver_id` references server
+* index on `hostserver_id`
 
 ## membership
 |      column name     |      data type     |      details                       |
 |----------------------|--------------------|------------------------------------|
-|     id               |     integer        |     not null, primary   key        |
-|     user_id          |     integer        |     not null, unique               |
+|     id               |     integer        |     not null, primary key          |
+|     first_user_id    |     integer        |     not null, unique               |
+|     second_user_id   |     integer        |     not null, unique               |
 |     server_id        |     integer        |     not null, unique               |
+
+* `first_user_id` references users
+* `second_user_id` references users
+* `server_id` references servers
+* index on `membership_id`
+
+## messages
+|      column name     |      data type     |      details                       |
+|----------------------|--------------------|------------------------------------|
+|     id               |     integer        |     not null, primary key          |
+|     user_id          |     integer        |     not null, unique               |
+|     channel_id       |     integer        |     not null, unique               |
+|     message          |     body           |     not null                       |
+|     is_private?      |     boolean        |     not null                       |
+
+* `user_id` references users
+* `channel_id` references channels
+* index on `message_id`
 
