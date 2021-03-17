@@ -87,11 +87,6 @@ entities: {
 
     },
 
-    ui:{
-        server_selected: true/false,
-        channel_selected: true/false,
-    },
-
    errors: {
       login: ["Incorrect username/password combination"]
    },
